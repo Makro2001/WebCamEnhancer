@@ -1,0 +1,1533 @@
+{
+  "schemaVersion": "3.0",
+  "lastUpdated": "2025-08-26",
+  "fileHash": "9fcafe061c91e48c8ad4abe8f9eba25962ef3956a8bc82efbaae888af59a54b7",
+  "hashMethod": "SHA-256",
+  "projectRepository": "https://github.com/Makro2001/WebCamEnhancer",
+  "projectDescription": "Официальный репозиторий WebCamEnhancer. Здесь вы можете найти исходный код, сообщить об ошибках или предложить улучшения."
+  "hashInstructions": "Для вычисления хэша новой версии базы данных:\n1. Сохраните файл в формате UTF-8 без BOM\n2. Убедитесь, что в файле нет лишних пробелов или символов\n3. Вычислите хэш с помощью одной из следующих команд:\n   - Windows: certutil -hashfile WebcamEnchancer_ManufacturerDatabase.json SHA256\n   - Linux/Mac: sha256sum WebcamEnchancer_ManufacturerDatabase.json\n   - Python: import hashlib; print(hashlib.sha256(open('WebcamEnchancer_ManufacturerDatabase.json','rb').read()).hexdigest())\n4. Скопируйте полученный хэш и замените значение в поле 'fileHash'",
+  "manufacturers": [
+    {
+      "name": "Logitech",
+      "pattern": "Logitech|Logitech C920|Logitech C922|Logitech C930e|Logitech Brio|Logitech Conference Cam BCC950|Logitech MX Brio|Logitech StreamCam",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Популярные потребительские камеры, включая C920, C922, C930e, Brio, Conference Cam BCC950, MX Brio 4K и StreamCam 2025",
+      "priority": 10,
+      "vid_pid": [
+        {
+          "vid": "046D",
+          "pid": "082D"
+        },
+        {
+          "vid": "046D",
+          "pid": "085B"
+        },
+        {
+          "vid": "046D",
+          "pid": "085C"
+        },
+        {
+          "vid": "046D",
+          "pid": "0893"
+        },
+        {
+          "vid": "046D",
+          "pid": "08F0"
+        },
+        {
+          "vid": "046D",
+          "pid": "0892"
+        },
+        {
+          "vid": "046D",
+          "pid": "0990"
+        }
+      ],
+      "knownIssues": [
+        "Необходимы обновления прошивки для стабильности 4K в MX Brio.",
+        "Возможны проблемы с аудио в некоторых моделях.",
+        "Конфликты с Zoom при использовании нескольких камер."
+      ],
+      "driverUrl": "https://support.logi.com/hc/ru",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Microsoft",
+      "pattern": "Microsoft|LifeCam|Microsoft LifeCam Studio|Microsoft LifeCam HD-3000|Microsoft Modern Webcam|Surface Camera",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Встроенные камеры Surface и LifeCam серии, оптимально работают с FrameServer",
+      "priority": 9,
+      "vid_pid": [
+        {
+          "vid": "045E",
+          "pid": "0779"
+        },
+        {
+          "vid": "045E",
+          "pid": "07A9"
+        },
+        {
+          "vid": "045E",
+          "pid": "07FD"
+        },
+        {
+          "vid": "045E",
+          "pid": "07C0"
+        }
+      ],
+      "knownIssues": [
+        "Конфликты с старыми драйверами в Windows 11.",
+        "Проблемы с автоматической настройкой экспозиции.",
+        "Иногда требуется перезагрузка после обновления Windows."
+      ],
+      "driverUrl": "https://support.microsoft.com/ru-ru",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Insta360",
+      "pattern": "Insta360|Insta360 Link|Insta360 Link 2",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Камера 2025 для создателей контента с ИИ-трекингом и улучшенными функциями 2025 года",
+      "priority": 9,
+      "vid_pid": [
+        {
+          "vid": "2E0A",
+          "pid": "0001"
+        },
+        {
+          "vid": "2E0A",
+          "pid": "0002"
+        }
+      ],
+      "knownIssues": [
+        "Конфликты функций ИИ с виртуальными камерами.",
+        "Требует установки специального ПО для полной функциональности.",
+        "Проблемы с питанием при использовании через USB-хаб."
+      ],
+      "driverUrl": "https://www.insta360.com/ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Razer",
+      "pattern": "Razer|Razer Kiyo|Razer Kiyo Pro|Razer Kiyo Pro Ultra|Razer Kiyo 2",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Игровые камеры, включая Kiyo Pro Ultra 2025 с улучшенной подсветкой и ИИ-трекингом",
+      "priority": 8,
+      "vid_pid": [
+        {
+          "vid": "1532",
+          "pid": "0F0A"
+        },
+        {
+          "vid": "1532",
+          "pid": "0F10"
+        }
+      ],
+      "knownIssues": [
+        "Проблемы с освещением в низком свете.",
+        "Требует Razer Synapse для настройки.",
+        "Конфликты с некоторыми версиями OBS Studio."
+      ],
+      "driverUrl": "https://www.razer.com/ru-ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Dell",
+      "pattern": "Dell|Dell UltraSharp 4K Webcam|Dell UltraSharp 5K Webcam|Dell Pro Webcam",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Профессиональные веб-камеры Dell UltraSharp 4K/5K и Dell Pro Webcam 2025 с улучшенной оптикой",
+      "priority": 8,
+      "vid_pid": [
+        {
+          "vid": "413C",
+          "pid": "A001"
+        },
+        {
+          "vid": "413C",
+          "pid": "A002"
+        }
+      ],
+      "knownIssues": [
+        "Требует обновлений BIOS для ноутбуков.",
+        "Проблемы с аудио в некоторых конфигурациях.",
+        "Иногда требуется переустановка драйверов после обновления Windows."
+      ],
+      "driverUrl": "https://www.dell.com/support/home/ru-ru",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "HP",
+      "pattern": "HP|Hewlett-Packard|HP 325 FHD Webcam|HP Elite Webcam",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Встроенные камеры ноутбуков HP и модель HP 325 FHD/Elite Webcam 2025",
+      "priority": 7,
+      "vid_pid": [
+        {
+          "vid": "03F0",
+          "pid": "2B4A"
+        },
+        {
+          "vid": "03F0",
+          "pid": "2C4A"
+        }
+      ],
+      "knownIssues": [
+        "Конфликты с Zoom в корпоративных сетях.",
+        "Проблемы с автоматической настройкой экспозиции в темных помещениях."
+      ],
+      "driverUrl": "https://support.hp.com/ru-ru",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Lenovo",
+      "pattern": "Lenovo|Lenovo ThinkVision Cam|ThinkVision Cam",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Встроенные камеры ноутбуков Lenovo и отдельные модели ThinkVision Cam 2025",
+      "priority": 6,
+      "vid_pid": [
+        {
+          "vid": "17EF",
+          "pid": "480F"
+        },
+        {
+          "vid": "17EF",
+          "pid": "4810"
+        }
+      ],
+      "knownIssues": [
+        "Проблемы с фокусом в низком освещении.",
+        "Иногда требуется обновление драйверов для поддержки Windows Hello."
+      ],
+      "driverUrl": "https://support.lenovo.com/ru/ru",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Acer",
+      "pattern": "Acer|Acer Predator Cam|Predator Cam",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Встроенные камеры ноутбуков Acer и игровые модели Predator Cam 2025",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "064E",
+          "pid": "A101"
+        },
+        {
+          "vid": "064E",
+          "pid": "A102"
+        }
+      ],
+      "knownIssues": [],
+      "driverUrl": "https://www.acer.com/ru-ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "ASUS",
+      "pattern": "ASUS|ASUS ROG Eye|ROG Eye",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Встроенные камеры ноутбуков ASUS и игровые модели ROG Eye 2025",
+      "priority": 4,
+      "vid_pid": [
+        {
+          "vid": "0B05",
+          "pid": "17CB"
+        },
+        {
+          "vid": "0B05",
+          "pid": "17CC"
+        }
+      ],
+      "knownIssues": [
+        "Конфликты с ROG софтом.",
+        "Проблемы с настройками разрешения в некоторых играх."
+      ],
+      "driverUrl": "https://www.asus.com/ru/support/",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Canon",
+      "pattern": "Canon|Canon Webcam Utility|Canon EOS Webcam Utility",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Профессиональные камеры и утилита для использования как веб-камеры, включая EOS Webcam Utility 2.0",
+      "priority": 3,
+      "vid_pid": [
+        {
+          "vid": "04A9",
+          "pid": "324E"
+        },
+        {
+          "vid": "04A9",
+          "pid": "328C"
+        }
+      ],
+      "knownIssues": [
+        "Требует EOS Utility для полной функциональности.",
+        "Ограниченная поддержка в некоторых видеоконференц-приложениях."
+      ],
+      "driverUrl": "https://www.canon.ru/support/",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Sony",
+      "pattern": "Sony|Sony ZV-E1|Sony ZV-1|Sony WA-1000ES|Sony Alpha Web",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Высококачественные камеры, включая ZV-E1 2025 и Alpha Web 2025",
+      "priority": 3,
+      "vid_pid": [
+        {
+          "vid": "054C",
+          "pid": "0CE6"
+        },
+        {
+          "vid": "054C",
+          "pid": "0CE7"
+        }
+      ],
+      "knownIssues": [
+        "Проблемы с USB 3.0 в старых ПК.",
+        "Требуется специальное ПО для использования в качестве веб-камеры."
+      ],
+      "driverUrl": "https://www.sony.ru/electronics/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "NexiGo",
+      "pattern": "NexiGo|NexiGo N60 4K|NexiGo N930E|NexiGo N65 1080P|NexiGo N70 4K",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Профессиональные веб-камеры для стриминга, включая новые модели N70 4K 2025",
+      "priority": 8,
+      "vid_pid": [
+        {
+          "vid": "1E4E",
+          "pid": "0100"
+        },
+        {
+          "vid": "1E4E",
+          "pid": "0101"
+        },
+        {
+          "vid": "1E4E",
+          "pid": "0102"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки дополнительных драйверов для 4K разрешения.",
+        "Иногда проблемы с аудио при использовании через USB-хаб."
+      ],
+      "driverUrl": "https://www.nexigo.net/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Elgato",
+      "pattern": "Elgato|Elgato Facecam|Elgato Facecam Pro",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Профессиональное оборудование для стриминга, включая Facecam Pro 2025 с улучшенными характеристиками",
+      "priority": 7,
+      "vid_pid": [
+        {
+          "vid": "0FD9",
+          "pid": "006C"
+        },
+        {
+          "vid": "0FD9",
+          "pid": "006D"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки Elgato Camera Hub для полной функциональности.",
+        "Высокое энергопотребление при использовании в 4K."
+      ],
+      "driverUrl": "https://www.elgato.com/ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Obsbot",
+      "pattern": "Obsbot|Obsbot Tiny 2|Obsbot Meet SE|Obsbot Tail 2",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Профессиональные веб-камеры с ИИ-отслеживанием, включая новые модели Tail 2 2025",
+      "priority": 7,
+      "vid_pid": [
+        {
+          "vid": "3434",
+          "pid": "0001"
+        },
+        {
+          "vid": "3434",
+          "pid": "0002"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки Obsbot Center для использования ИИ-функций.",
+        "Иногда проблемы с подключением при использовании через USB-хаб."
+      ],
+      "driverUrl": "https://www.obsbot.com/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Samsung",
+      "pattern": "Samsung|Samsung SEW-3040|Samsung Webcam S9",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Встроенные камеры ноутбуков Samsung и отдельная модель Webcam S9 2025",
+      "priority": 6,
+      "vid_pid": [
+        {
+          "vid": "04E8",
+          "pid": "73D5"
+        },
+        {
+          "vid": "04E8",
+          "pid": "73D6"
+        }
+      ],
+      "knownIssues": [
+        "Ограниченная поддержка в некоторых приложениях видеоконференцсвязи.",
+        "Проблемы с автоматической настройкой экспозиции в темных помещениях."
+      ],
+      "driverUrl": "https://www.samsung.com/ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Epson",
+      "pattern": "Epson",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Камеры для конференц-связи, оптимально работают с FrameServer",
+      "priority": 6,
+      "vid_pid": [
+        {
+          "vid": "04B8",
+          "pid": "014A"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки специального ПО для полной функциональности.",
+        "Ограниченная поддержка в некоторых видеоконференц-приложениях."
+      ],
+      "driverUrl": "https://epson.ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Fujitsu",
+      "pattern": "Fujitsu",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Бизнес-камеры, требуют FrameServer для лучшей производительности",
+      "priority": 6,
+      "vid_pid": [
+        {
+          "vid": "12D1",
+          "pid": "1436"
+        }
+      ],
+      "knownIssues": [
+        "Требует обновления драйверов для поддержки Windows Hello.",
+        "Проблемы с аудио в некоторых конфигурациях."
+      ],
+      "driverUrl": "https://www.fujitsu.com/ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Panasonic",
+      "pattern": "Panasonic",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Профессиональные камеры, работают лучше с FrameServer",
+      "priority": 6,
+      "vid_pid": [
+        {
+          "vid": "04DA",
+          "pid": "2510"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки специального ПО для использования в качестве веб-камеры.",
+        "Ограниченная поддержка высоких разрешений в некоторых приложениях."
+      ],
+      "driverUrl": "https://www.panasonic.com/ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Jabra",
+      "pattern": "Jabra|Jabra PanaCast 20|Jabra PanaCast 50",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Устройства для видеоконференцсвязи, лучше работают без FrameServer",
+      "priority": 6,
+      "vid_pid": [
+        {
+          "vid": "1A86",
+          "pid": "0203"
+        },
+        {
+          "vid": "1A86",
+          "pid": "0204"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки Jabra Direct для полной функциональности.",
+        "Проблемы с аудио при использовании через Bluetooth."
+      ],
+      "driverUrl": "https://www.jabra.ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Poly",
+      "pattern": "Poly|Polycom|Poly Studio P15|Poly Studio X30|Poly Studio X50",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Профессиональные системы видеоконференцсвязи, включая новые модели Studio X50 2025",
+      "priority": 6,
+      "vid_pid": [
+        {
+          "vid": "0D8C",
+          "pid": "013C"
+        },
+        {
+          "vid": "0D8C",
+          "pid": "013D"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки Poly Lens для полной функциональности.",
+        "Высокое энергопотребление при использовании в высоком разрешении."
+      ],
+      "driverUrl": "https://www.poly.com/ru-ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Creative Labs",
+      "pattern": "Creative Labs|Creative Live! Cam SYNC|Creative Live! Cam Connect HD",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Потребительские и профессиональные камеры",
+      "priority": 6,
+      "vid_pid": [
+        {
+          "vid": "041E",
+          "pid": "406E"
+        },
+        {
+          "vid": "041E",
+          "pid": "406F"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки Creative Webcam Center для полной функциональности.",
+        "Проблемы с аудио в некоторых конфигурациях."
+      ],
+      "driverUrl": "https://support.creative.com/",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "AVerMedia",
+      "pattern": "AVerMedia|AVerMedia Live Stream CAM 513|AVerMedia Live Stream CAM 520",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Камеры для стриминга и захвата видео",
+      "priority": 6,
+      "vid_pid": [
+        {
+          "vid": "07CA",
+          "pid": "C513"
+        },
+        {
+          "vid": "07CA",
+          "pid": "C520"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки AVerMedia CAM2Companion для полной функциональности.",
+        "Проблемы с высоким разрешением при использовании через USB 2.0."
+      ],
+      "driverUrl": "https://www.avermedia.com/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "BenQ",
+      "pattern": "BenQ",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Бизнес-камеры для конференц-связи",
+      "priority": 6,
+      "vid_pid": [
+        {
+          "vid": "0489",
+          "pid": "C521"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки BenQ Meeting Owl для полной функциональности.",
+        "Ограниченная поддержка в некоторых видеоконференц-приложениях."
+      ],
+      "driverUrl": "https://www.benq.ru/ru-ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Plantronics",
+      "pattern": "Plantronics",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Устройства для коммуникации, лучше работают без FrameServer",
+      "priority": 6,
+      "vid_pid": [
+        {
+          "vid": "0699",
+          "pid": "9F43"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки Plantronics Hub для полной функциональности.",
+        "Проблемы с аудио при использовании через Bluetooth."
+      ],
+      "driverUrl": "https://www.plantronics.com/ru-ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Sennheiser",
+      "pattern": "Sennheiser",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Профессиональные аудио-видео решения",
+      "priority": 6,
+      "vid_pid": [
+        {
+          "vid": "1397",
+          "pid": "0022"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки Sennheiser Control для полной функциональности.",
+        "Высокое энергопотребление при использовании в высоком разрешении."
+      ],
+      "driverUrl": "https://en-us.sennheiser.com/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Corsair",
+      "pattern": "Corsair",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Игровые периферийные устройства",
+      "priority": 6,
+      "vid_pid": [
+        {
+          "vid": "1B1C",
+          "pid": "1B20"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки iCUE для полной функциональности.",
+        "Проблемы с подсветкой при использовании через USB-хаб."
+      ],
+      "driverUrl": "https://www.corsair.com/ru/ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Trust",
+      "pattern": "Trust",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Бюджетные потребительские камеры",
+      "priority": 6,
+      "vid_pid": [
+        {
+          "vid": "145F",
+          "pid": "01E1"
+        }
+      ],
+      "knownIssues": [
+        "Ограниченная поддержка высоких разрешений.",
+        "Проблемы с аудио в некоторых конфигурациях."
+      ],
+      "driverUrl": "https://www.trust.com/ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Genius",
+      "pattern": "Genius|Genius QCam 6000|FaceCam",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Бюджетные камеры для дома и офиса, включая QCam 6000 и FaceCam серии",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "0458",
+          "pid": "708C"
+        },
+        {
+          "vid": "0458",
+          "pid": "708F"
+        }
+      ],
+      "knownIssues": [
+        "Ограниченная поддержка высоких разрешений.",
+        "Проблемы с автоматической настройкой экспозиции в темных помещениях."
+      ],
+      "driverUrl": "https://www.geniusnet.com/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "ELECOM",
+      "pattern": "ELECOM|ELECOM UCAM-DL500",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Японские потребительские камеры, включая UCAM-DL500",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "056E",
+          "pid": "2004"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки специального ПО для полной функциональности.",
+        "Ограниченная поддержка в некоторых видеоконференц-приложениях."
+      ],
+      "driverUrl": "https://www2.elecom.co.jp/support/",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Anker",
+      "pattern": "Anker|Anker PowerConf C200 2K",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Современные потребительские камеры, включая PowerConf C200 2K",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "045E",
+          "pid": "077A"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки AnkerWork для полной функциональности.",
+        "Проблемы с подключением при использовании через USB-хаб."
+      ],
+      "driverUrl": "https://www.anker.com/ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Xiaomi",
+      "pattern": "Xiaomi|Xiaomi Mi Webcam",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Камеры в ноутбуках и отдельные устройства Mi Webcam",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "2717",
+          "pid": "FF48"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки Mi Webcam Utility для полной функциональности.",
+        "Ограниченная поддержка высоких разрешений в некоторых приложениях."
+      ],
+      "driverUrl": "https://www.mi.com/ru/support/",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Huawei",
+      "pattern": "Huawei|Huawei Web Camera",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Камеры в ноутбуках и мобильные решения",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "12D1",
+          "pid": "14BB"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки Huawei PC Manager для полной функциональности.",
+        "Проблемы с аудио при использовании через Bluetooth."
+      ],
+      "driverUrl": "https://consumer.huawei.com/ru/support/",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Seagate",
+      "pattern": "Seagate",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Камеры в некоторых моделях ноутбуков",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "0480",
+          "pid": "A100"
+        }
+      ],
+      "knownIssues": [
+        "Ограниченная поддержка в некоторых видеоконференц-приложениях.",
+        "Проблемы с автоматической настройкой экспозиции."
+      ],
+      "driverUrl": "https://www.seagate.com/support/",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Kingston",
+      "pattern": "Kingston",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Камеры в некоторых моделях ноутбуков",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "2646",
+          "pid": "0010"
+        }
+      ],
+      "knownIssues": [
+        "Ограниченная поддержка высоких разрешений.",
+        "Проблемы с аудио в некоторых конфигурациях."
+      ],
+      "driverUrl": "https://www.kingston.com/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "A4Tech",
+      "pattern": "A4Tech|A4Tech PK-935",
+      "enableFrameServer": false,
+      "optimizationLevel": "Standard",
+      "description": "Бюджетные потребительские камеры, включая PK-935",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "093A",
+          "pid": "2468"
+        }
+      ],
+      "knownIssues": [
+        "Ограниченная поддержка высоких разрешений.",
+        "Проблемы с автоматической настройкой экспозиции в темных помещениях."
+      ],
+      "driverUrl": "https://www.a4tech.com/service.html",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Realtek",
+      "pattern": "Realtek|Realtek USB 2.0 Camera|Realtek UVC Camera",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Встроенные UVC-камеры в ноутбуках, лучше работают без FrameServer",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "0BDA",
+          "pid": "5796"
+        },
+        {
+          "vid": "0BDA",
+          "pid": "579A"
+        },
+        {
+          "vid": "0BDA",
+          "pid": "58B1"
+        },
+        {
+          "vid": "0BDA",
+          "pid": "5605"
+        }
+      ],
+      "knownIssues": [
+        "Проблемы с поддержкой высоких разрешений в некоторых ноутбуках.",
+        "Иногда требуется обновление драйверов для поддержки Windows Hello."
+      ],
+      "driverUrl": "https://www.realtek.com/ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Creative",
+      "pattern": "Creative",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Отдельные камеры бренда Creative (отличные от Creative Labs)",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "041E",
+          "pid": "4081"
+        }
+      ],
+      "knownIssues": [
+        "Ограниченная поддержка в некоторых видеоконференц-приложениях.",
+        "Проблемы с аудио в некоторых конфигурациях."
+      ],
+      "driverUrl": "https://support.creative.com/",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "GoPro",
+      "pattern": "GoPro",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Экшн-камеры, оптимально работают с FrameServer",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "2672",
+          "pid": "0060"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки GoPro Webcam Utility для использования в качестве веб-камеры.",
+        "Ограниченная поддержка высоких разрешений в некоторых приложениях."
+      ],
+      "driverUrl": "https://gopro.com/ru/ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Nikon",
+      "pattern": "Nikon|Nikon Webcam Utility",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Профессиональные камеры и программное решение для использования камер Nikon как веб-камер",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "04B0",
+          "pid": "042D"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки Nikon Webcam Utility для полной функциональности.",
+        "Ограниченная поддержка в некоторых видеоконференц-приложениях."
+      ],
+      "driverUrl": "https://nikon.ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Olympus",
+      "pattern": "Olympus",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Профессиональные камеры для медицинских и промышленных целей",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "05A6",
+          "pid": "0317"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки Olympus Stream для использования в качестве веб-камеры.",
+        "Ограниченная поддержка высоких разрешений в некоторых приложениях."
+      ],
+      "driverUrl": "https://www.olympus.eu/en/support/",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Fujifilm",
+      "pattern": "Fujifilm|Fujifilm X Webcam",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Профессиональные камеры с высоким качеством изображения и программное решение X Webcam",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "04CB",
+          "pid": "0101"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки Fujifilm X Webcam Utility для полной функциональности.",
+        "Ограниченная поддержка в некоторых видеоконференц-приложениях."
+      ],
+      "driverUrl": "https://www.fujifilm.com/ru/ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Blackmagic Design",
+      "pattern": "Blackmagic Design",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Профессиональные камеры для видеопроизводства",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "1EDC",
+          "pid": "0101"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки Blackmagic Desktop Video для использования в качестве веб-камеры.",
+        "Высокие требования к системе для работы в высоком разрешении."
+      ],
+      "driverUrl": "https://www.blackmagicdesign.com/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Axis Communications",
+      "pattern": "Axis Communications",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Профессиональные IP-камеры",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "0801",
+          "pid": "0001"
+        }
+      ],
+      "knownIssues": [
+        "Требует настройки через веб-интерфейс камеры.",
+        "Ограниченная поддержка в некоторых видеоконференц-приложениях."
+      ],
+      "driverUrl": "https://www.axis.com/ru-ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Hikvision",
+      "pattern": "Hikvision|Hikvision DS-2CD1143G0-IZS",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Профессиональные системы видеонаблюдения, включая DS-2CD1143G0-IZS",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "2AD9",
+          "pid": "0101"
+        }
+      ],
+      "knownIssues": [
+        "Требует настройки через Hikvision iVMS-4200.",
+        "Ограниченная поддержка в некоторых видеоконференц-приложениях."
+      ],
+      "driverUrl": "https://www.hikvision.com/ru/support/",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Dahua",
+      "pattern": "Dahua|Dahua IPC-HFW5449T1-AS-LED",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Профессиональные системы видеонаблюдения, включая IPC-HFW5449T1-AS-LED",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "2A44",
+          "pid": "0001"
+        }
+      ],
+      "knownIssues": [
+        "Требует настройки через Dahua SmartPSS.",
+        "Ограниченная поддержка в некоторых видеоконференц-приложениях."
+      ],
+      "driverUrl": "https://www.dahuasecurity.com/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "RICOH",
+      "pattern": "RICOH",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Профессиональные камеры, включая Theta серии",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "05CA",
+          "pid": "180A"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки RICOH Stream для использования в качестве веб-камеры.",
+        "Ограниченная поддержка высоких разрешений в некоторых приложениях."
+      ],
+      "driverUrl": "https://www.ricoh.com/support/",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "YI Technology",
+      "pattern": "YI Technology",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Камеры для домашнего использования",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "2CCF",
+          "pid": "3001"
+        }
+      ],
+      "knownIssues": [
+        "Ограниченная поддержка в некоторых видеоконференц-приложениях.",
+        "Проблемы с автоматической настройкой экспозиции в темных помещениях."
+      ],
+      "driverUrl": "https://www.yitechnology.com/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Zhiyun",
+      "pattern": "Zhiyun",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Камеры и стабилизаторы для видеосъемки",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "2341",
+          "pid": "0042"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки Zhiyun Play для полной функциональности.",
+        "Проблемы с подключением при использовании через USB-хаб."
+      ],
+      "driverUrl": "https://www.zhiyun-tech.com/ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "DJI",
+      "pattern": "DJI",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Профессиональные камеры для дронов и видеосъемки",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "2CA3",
+          "pid": "001A"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки DJI Webcam Utility для использования в качестве веб-камеры.",
+        "Ограниченная поддержка в некоторых видеоконференц-приложениях."
+      ],
+      "driverUrl": "https://www.dji.com/ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Mobius Action Camera",
+      "pattern": "Mobius Action Camera",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Бюджетные экшн-камеры",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "0E8D",
+          "pid": "3329"
+        }
+      ],
+      "knownIssues": [
+        "Ограниченная поддержка высоких разрешений.",
+        "Проблемы с автоматической настройкой экспозиции в темных помещениях."
+      ],
+      "driverUrl": "https://www.mobiusactioncam.com/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Kodak",
+      "pattern": "Kodak",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Классические камеры с современными решениями",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "040A",
+          "pid": "0540"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки Kodak Webcam Software для полной функциональности.",
+        "Ограниченная поддержка высоких разрешений в некоторых приложениях."
+      ],
+      "driverUrl": "https://www.kodak.com/ru/ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Polaroid",
+      "pattern": "Polaroid",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Камеры с ретро-стилем и современными функциями",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "04FC",
+          "pid": "0568"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки Polaroid Webcam Utility для полной функциональности.",
+        "Ограниченная поддержка в некоторых видеоконференц-приложениях."
+      ],
+      "driverUrl": "https://www.polaroid.com/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Vivitar",
+      "pattern": "Vivitar",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Бюджетные потребительские камеры",
+      "priority": 5,
+      "vid_pid": [
+        {
+          "vid": "145F",
+          "pid": "0138"
+        }
+      ],
+      "knownIssues": [
+        "Ограниченная поддержка высоких разрешений.",
+        "Проблемы с автоматической настройкой экспозиции в темных помещениях."
+      ],
+      "driverUrl": "https://www.vivitar.com/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "LogiLink",
+      "pattern": "LogiLink|LogiLink Webcam",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Бюджетные USB-камеры",
+      "priority": 4,
+      "vid_pid": [
+        {
+          "vid": "1B71",
+          "pid": "3002"
+        }
+      ],
+      "knownIssues": [
+        "Ограниченная поддержка высоких разрешений.",
+        "Проблемы с аудио в некоторых конфигурациях."
+      ],
+      "driverUrl": "https://www.logilink.eu/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "TeckNet",
+      "pattern": "TeckNet|TeckNet Full HD Webcam",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Бюджетные USB-камеры с Full HD разрешением",
+      "priority": 4,
+      "vid_pid": [
+        {
+          "vid": "1908",
+          "pid": "2310"
+        }
+      ],
+      "knownIssues": [
+        "Ограниченная поддержка высоких разрешений.",
+        "Проблемы с автоматической настройкой экспозиции в темных помещениях."
+      ],
+      "driverUrl": "https://www.tecknet.co.uk/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "iClever",
+      "pattern": "iClever|iClever HD Webcam",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Бюджетные USB-камеры для домашнего использования",
+      "priority": 4,
+      "vid_pid": [
+        {
+          "vid": "1E4E",
+          "pid": "0100"
+        }
+      ],
+      "knownIssues": [
+        "Ограниченная поддержка высоких разрешений.",
+        "Проблемы с аудио в некоторых конфигурациях."
+      ],
+      "driverUrl": "https://www.iclever.com/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Toshiba",
+      "pattern": "Toshiba",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Встроенные камеры ноутбуков Toshiba",
+      "priority": 4,
+      "vid_pid": [
+        {
+          "vid": "0489",
+          "pid": "C521"
+        }
+      ],
+      "knownIssues": [
+        "Проблемы с автоматической настройкой экспозиции в темных помещениях.",
+        "Иногда требуется обновление драйверов для поддержки Windows Hello."
+      ],
+      "driverUrl": "https://support.toshiba.com/",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "AOC",
+      "pattern": "AOC",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Мониторы с встроенными веб-камерами",
+      "priority": 4,
+      "vid_pid": [
+        {
+          "vid": "0458",
+          "pid": "708C"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки AOC Webcam Utility для полной функциональности.",
+        "Ограниченная поддержка высоких разрешений в некоторых приложениях."
+      ],
+      "driverUrl": "https://www.aoc.com/ru-ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "LG",
+      "pattern": "LG|LG UltraFine Webcam",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Встроенные камеры ноутбуков и мониторов LG, включая UltraFine Webcam",
+      "priority": 4,
+      "vid_pid": [
+        {
+          "vid": "043E",
+          "pid": "7320"
+        }
+      ],
+      "knownIssues": [
+        "Проблемы с автоматической настройкой экспозиции в темных помещениях.",
+        "Ограниченная поддержка высоких разрешений в некоторых приложениях."
+      ],
+      "driverUrl": "https://www.lg.com/ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Samsung Electronics",
+      "pattern": "Samsung Electronics",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Встроенные камеры ноутбуков и мониторов Samsung",
+      "priority": 4,
+      "vid_pid": [
+        {
+          "vid": "0419",
+          "pid": "A001"
+        }
+      ],
+      "knownIssues": [
+        "Проблемы с автоматической настройкой экспозиции в темных помещениях.",
+        "Иногда требуется обновление драйверов для поддержки Windows Hello."
+      ],
+      "driverUrl": "https://www.samsung.com/ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "ViewSonic",
+      "pattern": "ViewSonic|ViewSonic GC100",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Мониторы с профессиональными веб-камерами, включая GC100",
+      "priority": 4,
+      "vid_pid": [
+        {
+          "vid": "1B71",
+          "pid": "3002"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки ViewSonic Webcam Utility для полной функциональности.",
+        "Ограниченная поддержка высоких разрешений в некоторых приложениях."
+      ],
+      "driverUrl": "https://www.viewsonic.com/support/",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Aver",
+      "pattern": "Aver|AVer CAM340+|AVer CAM340",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Профессиональные камеры для конференц-связи и образовательных целей",
+      "priority": 4,
+      "vid_pid": [
+        {
+          "vid": "0403",
+          "pid": "B102"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки AVer 2.0 для полной функциональности.",
+        "Высокое энергопотребление при использовании в высоком разрешении."
+      ],
+      "driverUrl": "https://www.aver.com/ru/support/",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Logi",
+      "pattern": "Logi",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Бюджетные потребительские камеры",
+      "priority": 4,
+      "vid_pid": [
+        {
+          "vid": "046D",
+          "pid": "082D"
+        }
+      ],
+      "knownIssues": [
+        "Ограниченная поддержка высоких разрешений.",
+        "Проблемы с аудио в некоторых конфигурациях."
+      ],
+      "driverUrl": "https://www.logi.com/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "EasyAcc",
+      "pattern": "EasyAcc|EasyAcc Full HD Webcam",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Бюджетные USB-камеры для домашнего использования",
+      "priority": 4,
+      "vid_pid": [
+        {
+          "vid": "1E4E",
+          "pid": "0100"
+        }
+      ],
+      "knownIssues": [
+        "Ограниченная поддержка высоких разрешений.",
+        "Проблемы с автоматической настройкой экспозиции в темных помещениях."
+      ],
+      "driverUrl": "https://www.easyacc.com/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Victure",
+      "pattern": "Victure|Victure PC50",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Камеры для стриминга и записи видео, включая PC50",
+      "priority": 4,
+      "vid_pid": [
+        {
+          "vid": "1E4E",
+          "pid": "0100"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки Victure Webcam Utility для полной функциональности.",
+        "Проблемы с подключением при использовании через USB-хаб."
+      ],
+      "driverUrl": "https://victure.co/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Aukey",
+      "pattern": "Aukey|Aukey Webcam FHD",
+      "enableFrameServer": false,
+      "optimizationLevel": "Medium",
+      "description": "Бюджетные USB-камеры с Full HD разрешением",
+      "priority": 4,
+      "vid_pid": [
+        {
+          "vid": "1E4E",
+          "pid": "0100"
+        }
+      ],
+      "knownIssues": [
+        "Ограниченная поддержка высоких разрешений.",
+        "Проблемы с аудио в некоторых конфигурациях."
+      ],
+      "driverUrl": "https://www.aukey.com/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "TCL",
+      "pattern": "TCL|TCL Smart TV Camera",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Смарт-ТВ с интегрированными камерами",
+      "priority": 4,
+      "vid_pid": [
+        {
+          "vid": "1D6B",
+          "pid": "0203"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки TCL Camera App для полной функциональности.",
+        "Ограниченная поддержка в некоторых видеоконференц-приложениях."
+      ],
+      "driverUrl": "https://www.tcl.com/global/ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Hisense",
+      "pattern": "Hisense|Hisense Smart TV Camera",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Смарт-ТВ с интегрированными камерами",
+      "priority": 4,
+      "vid_pid": [
+        {
+          "vid": "1D6B",
+          "pid": "0203"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки Hisense Camera App для полной функциональности.",
+        "Ограниченная поддержка в некоторых видеоконференц-приложениях."
+      ],
+      "driverUrl": "https://www.hisense.com/ru/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Sony Electronics",
+      "pattern": "Sony Electronics",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Профессиональные камеры и оборудование",
+      "priority": 4,
+      "vid_pid": [
+        {
+          "vid": "054C",
+          "pid": "0CE6"
+        }
+      ],
+      "knownIssues": [
+        "Требует установки Sony Imaging Edge для полной функциональности.",
+        "Ограниченная поддержка высоких разрешений в некоторых приложениях."
+      ],
+      "driverUrl": "https://www.sony.com/electronics/support",
+      "minWindowsVersion": "10"
+    },
+    {
+      "name": "Virtual",
+      "pattern": "Virtual|OBS|ManyCam|SplitCam|XSplit|CamTwist|VCam|OBS Virtual Camera|ManyCam Virtual",
+      "enableFrameServer": true,
+      "optimizationLevel": "High",
+      "description": "Виртуальные веб-камеры программных решений",
+      "priority": 7,
+      "vid_pid": [],
+      "knownIssues": [
+        "Может конфликтовать с некоторыми приложениями.",
+        "Требует настройки в родительском приложении.",
+        "Иногда проблемы с производительностью при использовании нескольких виртуальных камер."
+      ],
+      "driverUrl": "",
+      "minWindowsVersion": "10"
+    }
+  ]
+}
