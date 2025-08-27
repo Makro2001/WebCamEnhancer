@@ -1,10 +1,10 @@
 {
   "schemaVersion": "3.0",
   "lastUpdated": "2025-08-26",
-  "fileHash": "9fcafe061c91e48c8ad4abe8f9eba25962ef3956a8bc82efbaae888af59a54b7",
+  "fileHash": "c2e270831e05e7902cb346c1c894cf765df26b4c",
   "hashMethod": "SHA-256",
   "projectRepository": "https://github.com/Makro2001/WebCamEnhancer",
-  "projectDescription": "Официальный репозиторий WebCamEnhancer. Здесь вы можете найти исходный код, сообщить об ошибках или предложить улучшения."
+  "projectDescription": "Официальный репозиторий WebCamEnhancer. Здесь вы можете найти исходный код, сообщить об ошибках или предложить улучшения.",
   "hashInstructions": "Для вычисления хэша новой версии базы данных:\n1. Сохраните файл в формате UTF-8 без BOM\n2. Убедитесь, что в файле нет лишних пробелов или символов\n3. Вычислите хэш с помощью одной из следующих команд:\n   - Windows: certutil -hashfile WebcamEnchancer_ManufacturerDatabase.json SHA256\n   - Linux/Mac: sha256sum WebcamEnchancer_ManufacturerDatabase.json\n   - Python: import hashlib; print(hashlib.sha256(open('WebcamEnchancer_ManufacturerDatabase.json','rb').read()).hexdigest())\n4. Скопируйте полученный хэш и замените значение в поле 'fileHash'",
   "manufacturers": [
     {
