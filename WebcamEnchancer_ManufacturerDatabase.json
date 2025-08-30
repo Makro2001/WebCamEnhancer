@@ -4,8 +4,9 @@
   "projectRepository": "https://github.com/Makro2001/WebCamEnhancer",
   "projectDescription": "Официальный репозиторий WebCamEnhancer. Здесь вы можете найти исходный код, сообщить об ошибках или предложить улучшения.",
   "hashInstructions": "Для вычисления хэша новой версии базы данных:\n1. Сохраните файл в формате UTF-8 без BOM\n2. Убедитесь, что в файле нет лишних пробелов или символов\n3. Вычислите хэш с помощью одной из следующих команд:\n   - Windows: certutil -hashfile WebcamEnchancer_ManufacturerDatabase.json SHA256\n   - Linux/Mac: sha256sum WebcamEnchancer_ManufacturerDatabase.json\n   - Python: import hashlib; print(hashlib.sha256(open('WebcamEnchancer_ManufacturerDatabase.json','rb').read()).hexdigest())",
-  "fileHash": "0fcdcda14bc07c776c9bd975d895d56babd7f63b7998ea657a4fcc008e9f0cca",
+  "fileHash": "fc1dcf84bb52d6da80d765c4e781ba477aa08f525e3890e0ac4d022c64358de7",
   "hashMethod": "SHA-256",
+  "validationInstructions": "Для проверки и редактирования базы данных:\n1. Проверьте базу на валидность JSON с помощью онлайн-валидатора (например, https://jsonlint.com/ или https://www.jsonschemavalidator.net/)\n2. Убедитесь, что файл сохранен в UTF-8 без BOM:\n   - В Notepad++: Кодировка → Кодировать в UTF-8 без BOM\n   - В VS Code: Нажмите на кодировку в правом нижнем углу и выберите \"Save with Encoding\" → UTF-8\n3. Проверьте обязательные поля для каждого производителя:\n   - name, pattern, enableFrameServer, optimizationLevel, description, priority, vid_pid, knownIssues, driverUrl, minWindowsVersion\n4. Убедитесь, что типы данных корректны (priority - число, enableFrameServer - true/false)\n5. Пересчитайте хэш-сумму после внесения изменений",
   "manufacturers": [
    {
       "name": "Logitech",
